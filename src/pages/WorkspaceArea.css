@@ -1,0 +1,855 @@
+.workspace-area .rectangle-31 {
+  border-radius: 3px;
+  background: #37373E;
+  margin: 5.5px 0 3.5px 0;
+  width: 148px;
+  height: 23px;
+}
+.workspace-area .flow {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #7EA6FF;
+}
+.workspace-area .link {
+  border-radius: 6px;
+  border: 1px solid #7EA6FF;
+  margin-right: 20px;
+  display: flex;
+  padding: 6.1px 12.7px 6.9px 12px;
+  box-sizing: border-box;
+}
+.workspace-area .theme {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .link-1 {
+  border-radius: 6px;
+  margin: 7.1px 0 7.9px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .container {
+  margin-right: 25.1px;
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.workspace-area .response {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .link-2 {
+  border-radius: 6px;
+  margin: 6.6px 0 8.4px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .container-25 {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.workspace-area .share {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.workspace-area .share-1 {
+  border-radius: 4px;
+  background: #848890;
+  position: relative;
+  margin-right: 21px;
+  display: flex;
+  padding: 4px 13.2px 4px 13px;
+  box-sizing: border-box;
+}
+.workspace-area .save {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.workspace-area .share-2 {
+  border-radius: 4px;
+  background: rgba(74, 222, 128, 0.8);
+  position: relative;
+  margin-right: 15px;
+  display: flex;
+  padding: 4px 17.6px 4px 16px;
+  box-sizing: border-box;
+}
+.workspace-area .close-1 {
+  margin-bottom: 1px;
+  width: 24px;
+  height: 24px;
+}
+.workspace-area .container-24 {
+  margin: 4.5px 0 2.5px 0;
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.workspace-area .container-29 {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 1390px;
+  height: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .rectangle-32 {
+  border-radius: 3px;
+  background: #37373E;
+  position: absolute;
+  left: 90px;
+  bottom: 16px;
+  width: 148px;
+  height: 23px;
+}
+.workspace-area .enter-form-name {
+  position: absolute;
+  left: 37px;
+  top: 17px;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.75;
+  color: rgba(118, 118, 118, 0.82);
+}
+.workspace-area .background-horizontal-border {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  background: #18181B;
+  position: relative;
+  display: flex;
+  padding: 11.5px 30px 11.5px 20px;
+  width: 1440px;
+  box-sizing: border-box;
+}
+.workspace-area .bubbles {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-3 {
+  margin-bottom: 8px;
+  display: flex;
+  align-self: flex-start;
+  box-sizing: border-box;
+}
+.workspace-area .vector {
+  width: 12px;
+  height: 12px;
+}
+.workspace-area .svg {
+  margin: 4.5px 10px 4.5px 0;
+  display: flex;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.workspace-area .text {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-5 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 18px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .svg-1 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .image {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-6 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-1 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-32 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .svg-2 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .video {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-7 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-2 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  align-self: flex-start;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-4 {
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .inputs {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-9 {
+  margin-bottom: 8px;
+  display: flex;
+  align-self: flex-start;
+  box-sizing: border-box;
+}
+.workspace-area .svg-3 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .text-1 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-11 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-3 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .svg-4 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .number {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-12 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-4 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-37 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .svg-5 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .email {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-13 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-5 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .vector-25 {
+  width: 13.3px;
+  height: 13.3px;
+}
+.workspace-area .svg-7 {
+  margin: 3.8px 9.3px 3.9px 0;
+  display: flex;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.workspace-area .phone {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-15 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-7 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 17.4px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-19 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .svg-6 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .date {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-14 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-6 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin: 0 12px 1px 0;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .vector-28 {
+  width: 13.3px;
+  height: 12.7px;
+}
+.workspace-area .svg-9 {
+  margin: 3.8px 9.3px 4.5px 0;
+  display: flex;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.workspace-area .rating {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-17 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-9 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-top: 1px;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 0 8px 17.3px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-26 {
+  margin-bottom: 11px;
+  display: flex;
+  flex-direction: row;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .svg-8 {
+  margin: 2.5px 8px 2.5px 0;
+  width: 16px;
+  height: 16px;
+}
+.workspace-area .buttons {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .container-16 {
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-8 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  align-self: flex-start;
+  padding: 8px 0 8px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-10 {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .container-8 {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.workspace-area .container-35 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+.workspace-area .gif {
+  width: 30px;
+  height: 30px;
+}
+.workspace-area .container-23 {
+  margin-right: 8px;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  box-sizing: border-box;
+}
+.workspace-area .gif-2 {
+  margin: 4.5px 0;
+  display: inline-block;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+.workspace-area .background-border-31 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  position: absolute;
+  top: 81px;
+  right: 0px;
+  display: flex;
+  flex-direction: row;
+  padding: 3.5px 0 3.5px 16px;
+  width: 149px;
+  box-sizing: border-box;
+}
+.workspace-area .container-2 {
+  position: relative;
+  display: flex;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-10 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-11 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-31 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-12 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-13 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-20 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-14 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-15 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-27 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-16 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-17 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-30 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-18 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-19 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-21 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-20 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-21 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-22 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-22 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-23 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-34 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-24 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-25 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-33 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-26 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-27 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-28 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-28 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  margin-right: 12px;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .background-border-29 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-36 {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  width: 310px;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-30 {
+  border-radius: 8px;
+  border: 1px solid #27272A;
+  background: #1F1F23;
+  align-self: flex-start;
+  width: 149px;
+  height: 39px;
+}
+.workspace-area .container-18 {
+  position: absolute;
+  right: 17px;
+  bottom: -620px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+.workspace-area .background-border-shadow {
+  box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #18181B;
+  position: relative;
+  display: flex;
+  padding: 64px 16px 0 16px;
+  height: 812px;
+  box-sizing: border-box;
+}
+.workspace-area .container-1 {
+  margin-right: 360px;
+  display: flex;
+  height: 844px;
+  box-sizing: border-box;
+}
+.workspace-area .vector-29 {
+  margin: 1px 10px 0 0;
+  width: 21px;
+  height: 21px;
+}
+.workspace-area .start {
+  margin-bottom: 1px;
+  display: inline-block;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.05;
+  color: #FFFFFF;
+}
+.workspace-area .event {
+  border-radius: 16px;
+  background: #18181B;
+  position: relative;
+  margin: 65px 0 687px 0;
+  display: flex;
+  flex-direction: row;
+  padding: 19px 0 19px 22px;
+  width: 309px;
+  box-sizing: border-box;
+}
+.workspace-area .background {
+  background: #1F1F23;
+  display: flex;
+  flex-direction: row;
+  padding: 16px 0 16px 16px;
+  width: 1440px;
+  box-sizing: border-box;
+}
+.workspace-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1440px;
+  box-sizing: border-box;
+}

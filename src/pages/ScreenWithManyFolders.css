@@ -1,0 +1,255 @@
+.screen-with-many-folders .dewank-rastogis-workspace {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container {
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .vector {
+  width: 4px;
+  height: 8px;
+}
+.screen-with-many-folders .svg {
+  margin: 7.5px 0;
+  display: flex;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-menu {
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 9.5px 24px 9.5px 9px;
+  width: 292px;
+  height: fit-content;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .horizontal-border {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  margin-bottom: 48px;
+  display: flex;
+  padding: 12px 12px 12px 0;
+  width: 1440px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .svg-1 {
+  width: 16px;
+  height: 16px;
+}
+.screen-with-many-folders .margin {
+  margin: 1.5px 8.1px 1.5px 0;
+  display: flex;
+  width: 24px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .create-afolder {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container-6 {
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-3 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10.5px 16.1px 10.5px 16px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .computer-networks-3 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container-7 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .delete-1 {
+  width: 20px;
+  height: 20px;
+}
+.screen-with-many-folders .frame-1039 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-5 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .computer-networks {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container-1 {
+  margin: 0.5px 12.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .delete-3 {
+  width: 20px;
+  height: 20px;
+}
+.screen-with-many-folders .frame-10391 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .computer-networks-1 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container-2 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .delete-5 {
+  width: 20px;
+  height: 20px;
+}
+.screen-with-many-folders .frame-10392 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-1 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .computer-networks-2 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.screen-with-many-folders .container-3 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .delete-7 {
+  width: 20px;
+  height: 20px;
+}
+.screen-with-many-folders .frame-10393 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-2 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .container-5 {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .svg-2 {
+  margin-bottom: 48px;
+  width: 40px;
+  height: 40px;
+}
+.screen-with-many-folders .create-atypebot {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.screen-with-many-folders .margin-1 {
+  display: flex;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .button-4 {
+  border-radius: 6px;
+  background: #1A5FFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 0;
+  width: 225px;
+  height: fit-content;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .list {
+  display: flex;
+  align-self: flex-start;
+  width: 1000px;
+  box-sizing: border-box;
+}
+.screen-with-many-folders .container-4 {
+  margin: 0 109px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.screen-with-many-folders {
+  background: linear-gradient(#18181B, #18181B), linear-gradient(#121212, #121212);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-bottom: 447px;
+  width: 1440px;
+  box-sizing: border-box;
+}

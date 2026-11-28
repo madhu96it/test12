@@ -1,0 +1,8 @@
+.send .container {
+  width: 38px;
+  height: 38px;
+}
+.send-1 {
+  display: flex;
+  box-sizing: border-box;
+}

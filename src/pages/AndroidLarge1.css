@@ -1,0 +1,46 @@
+.android-large-1 .rectangle-58 {
+  background: #FFFFFF;
+  width: 237px;
+  height: 39px;
+}
+.android-large-1 .container-1 {
+  background: url('assets/images/Screenshot33.png');
+  position: relative;
+  display: flex;
+  padding: 370px 5px 43px 5px;
+  width: 100%;
+  height: 452px;
+  box-sizing: border-box;
+}
+.android-large-1 .rectangle-57 {
+  background: #FFFFFF;
+  position: absolute;
+  left: 43px;
+  top: 12px;
+  width: 130px;
+  height: 14px;
+}
+.android-large-1 .enter-your-number {
+  position: relative;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 11px;
+  color: #828181;
+}
+.android-large-1 .container {
+  background: url('assets/images/Screenshot34.png');
+  position: relative;
+  display: flex;
+  padding: 12px 63.4px 25px 0;
+  width: 266px;
+  box-sizing: border-box;
+}
+.android-large-1 {
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-bottom: 296px;
+  box-sizing: border-box;
+}

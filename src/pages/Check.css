@@ -1,0 +1,8 @@
+.check .container {
+  width: 24px;
+  height: 24px;
+}
+.check-1 {
+  display: flex;
+  box-sizing: border-box;
+}

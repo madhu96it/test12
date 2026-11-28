@@ -1,0 +1,49 @@
+.publish-form-desktop .hello-guys {
+  margin: 0 0 131.5px 113.2px;
+  display: inline-block;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 13.1px;
+  color: #FFFFFF;
+}
+.publish-form-desktop .rectangle-55 {
+  background: #FFFFFF;
+  width: 298px;
+  height: 59px;
+}
+.publish-form-desktop .container {
+  background: url('assets/images/MyTypebotThemeTypebot1.png');
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: flex-start;
+  padding: 383.5px 0 38px 0;
+  width: 1132px;
+  box-sizing: border-box;
+}
+.publish-form-desktop .rectangle-57 {
+  background: #FFFFFF;
+  width: 196px;
+  height: 30px;
+}
+.publish-form-desktop .container-1 {
+  background: url('assets/images/Image8.png');
+  position: relative;
+  margin: 0 28px;
+  display: flex;
+  align-self: flex-start;
+  padding: 16px 0 23px 401px;
+  width: 991px;
+  height: 69px;
+  box-sizing: border-box;
+}
+.publish-form-desktop {
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  padding: 84px 0 117px 103px;
+  width: 1440px;
+  box-sizing: border-box;
+}

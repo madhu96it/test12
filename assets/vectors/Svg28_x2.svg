@@ -1,0 +1,10 @@
+<svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path d="M5.573,5L26.426,5L26.426,2.333L5.573,2.333L5.573,5ZM26.426,5C27.295,5 27.999,5.704 27.999,6.573L30.666,6.573C30.666,4.232 28.768,2.333 26.426,2.333L26.426,5ZM27.999,6.573L27.999,27.427L30.666,27.427L30.666,6.573L27.999,6.573ZM27.999,27.427C27.999,28.296 27.295,29 26.426,29L26.426,31.667C28.768,31.667 30.666,29.768 30.666,27.427L27.999,27.427ZM26.426,29L5.573,29L5.573,31.667L26.426,31.667L26.426,29ZM5.573,29C4.704,29 3.999,28.296 3.999,27.427L1.333,27.427C1.333,29.768 3.231,31.667 5.573,31.667L5.573,29ZM3.999,27.427L3.999,6.573L1.333,6.573L1.333,27.427L3.999,27.427ZM3.999,6.573C3.999,5.704 4.704,5 5.573,5L5.573,2.333C3.231,2.333 1.333,4.232 1.333,6.573L3.999,6.573Z" fill="#4B83FF"/>
+<line x1="8.001" y1="3.667" x2="8.001" y2="30.333" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="21.333" y1="3.667" x2="21.333" y2="30.333" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="2.666" y1="15.667" x2="29.333" y2="15.667" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="2.666" y1="9" x2="9.333" y2="9" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="2.666" y1="22.333" x2="9.333" y2="22.333" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="22.666" y1="22.333" x2="29.333" y2="22.333" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="22.666" y1="9" x2="29.333" y2="9" stroke="#4B83FF" stroke-width="1.333" stroke-miterlimit="3.999327" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,14 @@
+.group-22 .hi {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 15px;
+  color: #FFFFFF;
+}
+.group-22 {
+  border-radius: 6px;
+  background: #FF8E21;
+  display: flex;
+  padding: 8px 14.5px 9px 15px;
+  box-sizing: border-box;
+}

@@ -1,0 +1,341 @@
+.delete-folder .dewank-rastogis-workspace {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container {
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .vector {
+  width: 4px;
+  height: 8px;
+}
+.delete-folder .svg {
+  margin: 7.5px 0;
+  display: flex;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.delete-folder .button-menu {
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 9.5px 24px 9.5px 9px;
+  width: 292px;
+  height: fit-content;
+  box-sizing: border-box;
+}
+.delete-folder .horizontal-border {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  margin-bottom: 48px;
+  display: flex;
+  padding: 12px 12px 12px 0;
+  width: 1440px;
+  box-sizing: border-box;
+}
+.delete-folder .svg-1 {
+  width: 16px;
+  height: 16px;
+}
+.delete-folder .margin {
+  margin: 1.5px 8.1px 1.5px 0;
+  display: flex;
+  width: 24px;
+  height: 16px;
+  box-sizing: border-box;
+}
+.delete-folder .create-afolder {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container-3 {
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .button {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10.5px 16.1px 10.5px 16px;
+  box-sizing: border-box;
+}
+.delete-folder .computer-networks {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container-4 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .delete-1 {
+  width: 20px;
+  height: 20px;
+}
+.delete-folder .frame-1039 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.delete-folder .button-1 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.delete-folder .computer-networks-1 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container-5 {
+  margin: 0.5px 12.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .delete-3 {
+  width: 20px;
+  height: 20px;
+}
+.delete-folder .frame-10391 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.delete-folder .button-2 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.delete-folder .computer-networks-2 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container-6 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .delete-5 {
+  width: 20px;
+  height: 20px;
+}
+.delete-folder .frame-10392 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.delete-folder .button-3 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.delete-folder .computer-networks-3 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+.delete-folder .container-7 {
+  margin: 0.5px 4.2px 0.5px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .delete-7 {
+  width: 20px;
+  height: 20px;
+}
+.delete-folder .frame-10393 {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  box-sizing: border-box;
+}
+.delete-folder .button-4 {
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: row;
+  padding: 10px 16px 10px 16.2px;
+  box-sizing: border-box;
+}
+.delete-folder .container-2 {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.delete-folder .svg-2 {
+  margin-bottom: 48px;
+  width: 40px;
+  height: 40px;
+}
+.delete-folder .create-atypebot {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.delete-folder .margin-1 {
+  display: flex;
+  box-sizing: border-box;
+}
+.delete-folder .button-5 {
+  border-radius: 6px;
+  background: #1A5FFF;
+  margin-right: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 225px;
+}
+.delete-folder .rectangle-19 {
+  border-radius: 12px;
+  position: absolute;
+  left: 31px;
+  top: 94px;
+  width: 471px;
+  height: 73px;
+}
+.delete-folder .create-new-folder {
+  position: relative;
+  margin-bottom: 38px;
+  display: inline-block;
+  align-self: flex-start;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 27.3px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+.delete-folder .enter-folder-name {
+  position: relative;
+  margin: 0 13.2px 38px 13.2px;
+  display: inline-block;
+  align-self: flex-start;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 2.05;
+  color: rgba(161, 161, 161, 0.31);
+}
+.delete-folder .done {
+  margin: 0 20.5px 12px 0;
+  display: inline-block;
+  width: 70px;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 27.3px;
+  line-height: 1.5;
+  color: #4B83FF;
+}
+.delete-folder .line-4 {
+  background: #47474A;
+  margin-top: 3px;
+  width: 50px;
+  height: 0px;
+}
+.delete-folder .cancel {
+  margin-bottom: 12px;
+  display: inline-block;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 27.3px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+.delete-folder .container-8 {
+  position: relative;
+  margin-left: 57.8px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-self: center;
+  width: 360.6px;
+  box-sizing: border-box;
+}
+.delete-folder .folder-popup {
+  border-radius: 24px;
+  background: #18181B;
+  position: relative;
+  margin-bottom: 9px;
+  display: flex;
+  flex-direction: column;
+  padding: 31px 0 19px 29.8px;
+  width: 540px;
+  box-sizing: border-box;
+}
+.delete-folder .list {
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: row;
+  align-self: flex-start;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.delete-folder .frame-1040 {
+  align-self: flex-start;
+  width: 540px;
+  height: 261px;
+}
+.delete-folder .container-1 {
+  margin: 0 109px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.delete-folder {
+  background: linear-gradient(#18181B, #18181B), linear-gradient(#121212, #121212);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-bottom: 158px;
+  width: 1440px;
+  box-sizing: border-box;
+}

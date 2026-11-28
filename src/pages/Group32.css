@@ -1,0 +1,14 @@
+.group-32 .container {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 15px;
+  color: #FFFFFF;
+}
+.group-32 {
+  border-radius: 15px;
+  background: #FF8E21;
+  display: flex;
+  padding: 5px 11.4px 5px 10px;
+  box-sizing: border-box;
+}

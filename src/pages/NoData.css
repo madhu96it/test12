@@ -1,0 +1,124 @@
+.no-data .flow {
+  margin: 3px 8.5px 5px 0;
+  display: inline-block;
+  width: 32px;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.no-data .theme {
+  margin: 4px 0;
+  display: inline-block;
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.no-data .response {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #4B83FF;
+}
+.no-data .group-20 {
+  border-radius: 6px;
+  margin: 2.1px 0 5.9px 0;
+  display: flex;
+  box-sizing: border-box;
+}
+.no-data .share-2 {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.no-data .share-1 {
+  border-radius: 4px;
+  background: #1A5FFF;
+  position: relative;
+  margin-right: 21px;
+  display: flex;
+  padding: 4px 13.2px 4px 13px;
+  box-sizing: border-box;
+}
+.no-data .save {
+  overflow-wrap: break-word;
+  font-family: 'Open Sans';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+.no-data .share {
+  border-radius: 4px;
+  background: rgba(74, 222, 128, 0.8);
+  position: relative;
+  margin-right: 15px;
+  display: flex;
+  padding: 4px 17.6px 4px 16px;
+  box-sizing: border-box;
+}
+.no-data .close {
+  margin-bottom: 1px;
+  width: 24px;
+  height: 24px;
+}
+.no-data .container-1 {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+.no-data .container {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 776px;
+  height: fit-content;
+  box-sizing: border-box;
+}
+.no-data .rectangle-35 {
+  border-radius: 6px;
+  border: 1px solid #444444;
+  position: absolute;
+  top: 6px;
+  right: 624px;
+  width: 93px;
+  height: 33px;
+}
+.no-data .group-42 {
+  border: 2px solid #2C2C2F;
+  background: #18181B;
+  position: relative;
+  margin-bottom: 372px;
+  display: flex;
+  padding: 11px 59px 20px 59px;
+  width: 1440px;
+  box-sizing: border-box;
+}
+.no-data .no-response-yet-collected {
+  margin-left: 23.1px;
+  overflow-wrap: break-word;
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 36px;
+  color: rgba(105, 105, 105, 0.45);
+}
+.no-data {
+  background: #18171C;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 428px;
+  width: 1440px;
+  box-sizing: border-box;
+}

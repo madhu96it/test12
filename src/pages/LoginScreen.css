@@ -1,0 +1,169 @@
+.login-screen .ellipse-1 {
+  position: absolute;
+  top: 785px;
+  right: 334px;
+  width: 229px;
+  height: 229px;
+}
+.login-screen .ellipse-2 {
+  position: absolute;
+  top: 178px;
+  right: -114px;
+  width: 229px;
+  height: 229px;
+}
+.login-screen .arrow-back-1 {
+  position: relative;
+  margin: 0 22px 178px 22px;
+  align-self: flex-start;
+  width: 30px;
+  height: 30px;
+}
+.login-screen .group-2 {
+  border-radius: 6px;
+  transform: rotate(-21.447deg);
+  margin-right: 155.3px;
+  width: 283.3px;
+  height: 273.6px;
+}
+.login-screen .email {
+  margin-bottom: 7px;
+  display: inline-block;
+  align-self: flex-start;
+  overflow-wrap: break-word;
+  font-family: 'Poppins';
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #FFFFFF;
+}
+.login-screen .enter-your-email {
+  overflow-wrap: break-word;
+  font-family: 'Poppins';
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #636364;
+}
+.login-screen .container-1 {
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  position: relative;
+  margin-left: 0.1px;
+  padding: 9px 10.2px 11.3px 10.2px;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen .email-form {
+  border-radius: 12px;
+  margin-bottom: 29.9px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen .password {
+  margin: 0 1.6px 6.8px 1.6px;
+  display: inline-block;
+  align-self: flex-start;
+  overflow-wrap: break-word;
+  font-family: 'Poppins';
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #FFFFFF;
+}
+.login-screen .container {
+  overflow-wrap: break-word;
+  font-family: 'Poppins';
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #636364;
+}
+.login-screen .container {
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  position: relative;
+  padding: 11px 12.3px 9.3px 12.3px;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen .password-form {
+  border-radius: 12px;
+  margin: 0 0 30.1px 0.1px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen .log-in {
+  overflow-wrap: break-word;
+  font-family: 'Poppins';
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #FFFFFF;
+}
+.login-screen .sign-in-button {
+  box-shadow: 0px 4px 10px 0px rgba(233, 68, 75, 0.25);
+  border-radius: 12px;
+  background: #1A5FFF;
+  position: relative;
+  margin-left: 0.1px;
+  display: flex;
+  padding: 11.4px 0 9px 0;
+  width: 314px;
+  box-sizing: border-box;
+}
+.login-screen .group-1 {
+  border-radius: 12px;
+  margin-bottom: 14.3px;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen .dont-have-an-account-register-now {
+  margin: 0 20.2px;
+  align-self: flex-start;
+  overflow-wrap: break-word;
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  color: #FFFFFF;
+}
+.dont-have-an-account-register-now {
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  line-height: 1.333;
+  color: #1A5FFF;
+}
+.login-screen .container-3 {
+  margin: 52px 0 35.2px 0;
+  display: flex;
+  flex-direction: column;
+  width: 314px;
+  box-sizing: border-box;
+}
+.login-screen .container-2 {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-self: flex-start;
+  width: fit-content;
+  box-sizing: border-box;
+}
+.login-screen {
+  background: linear-gradient(#18181B, #18181B), linear-gradient(#121212, #121212);
+  display: flex;
+  flex-direction: column;
+  padding: 70px 0 263.8px 44px;
+  width: 1440px;
+  box-sizing: border-box;
+}
